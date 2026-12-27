@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>네모 · 같이 만들기</title>
-<meta property="og:title" content="네모 · Decoy">
+<meta property="og:title" content="네모 · Nemo">
 <meta property="og:description" content="같이 블럭 쌓아요 · Come build with me">
 <link rel="stylesheet" href="style.css">
 <style>
@@ -30,17 +30,17 @@
   var en = !/^ko/i.test(navigator.language || "");
   if (en) {
     document.documentElement.lang = "en";
-    document.title = "Decoy · Build together";
-    document.getElementById("brand").textContent = "Decoy";
-    document.getElementById("owner").textContent = "© 2026 Decoy";
+    document.title = "Nemo · Build together";
+    document.getElementById("brand").textContent = "Nemo";
+    document.getElementById("owner").textContent = "© 2026 Nemo";
     document.getElementById("title").textContent = "Come build with me";
-    document.getElementById("desc").textContent = "A friend invited you to build together in Decoy.";
-    document.getElementById("open").textContent = "Open in Decoy";
+    document.getElementById("desc").textContent = "A friend invited you to build together in Nemo.";
+    document.getElementById("open").textContent = "Open in Nemo";
     document.getElementById("store").innerHTML = 'No app yet? <a href="https://apps.apple.com/app/id6838769878">Get it on the App Store</a>';
   }
   var link = document.getElementById("open");
   if (ok) {
-    var url = "decoy://join?room=" + room;
+    var url = "nemoblock://join?room=" + room;
     link.href = url;
     location.href = url;
   } else {

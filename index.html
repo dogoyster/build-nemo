@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#ffffff">
-<title>Decoy · Still building</title>
-<meta name="description" content="Decoy is still being built, one brick at a time. Join the waitlist.">
+<title>Nemo · Still building</title>
+<meta name="description" content="Nemo is still being built, one brick at a time. Join the waitlist.">
 <link rel="icon" href="img/icon.png">
 <style>
   :root { --ink: #000; --paper: #fff; --soft: rgba(0,0,0,.55); --line: rgba(0,0,0,.14); }
@@ -70,7 +70,7 @@
 <body>
 <div class="page">
   <header>
-    <div class="brand">Decoy</div>
+    <div class="brand">Nemo</div>
     <label class="lang">
       <span class="sr">Language</span>
       <select id="lang" aria-label="Language">
@@ -89,7 +89,7 @@
 
     <section class="copy">
       <h1 data-t="title">Still building.</h1>
-      <p class="lead" data-t="lead">We're stacking the last few bricks. Join the waitlist and we'll email you once Decoy is ready for iPhone.</p>
+      <p class="lead" data-t="lead">We're stacking the last few bricks. Join the waitlist and we'll email you once Nemo is ready for iPhone.</p>
 
       <form id="wait" novalidate>
         <label for="w-email" class="sr" data-t="emailLabel">Email</label>
@@ -104,7 +104,7 @@
   </main>
 
   <footer>
-    <span>© 2026 Decoy</span>
+    <span>© 2026 Nemo</span>
     <a href="privacy.html" data-t="privacy">Privacy</a>
     <a href="terms.html" data-t="terms">Terms</a>
   </footer>
@@ -114,9 +114,9 @@
 (function () {
   var T = {
     en: {
-      docTitle: "Decoy · Still building",
+      docTitle: "Nemo · Still building",
       title: "Still building.",
-      lead: "We're stacking the last few bricks. Join the waitlist and we'll email you once Decoy is ready for iPhone.",
+      lead: "We're stacking the last few bricks. Join the waitlist and we'll email you once Nemo is ready for iPhone.",
       emailLabel: "Email", placeholder: "Email address",
       button: "Join the waitlist",
       consent: "Save my email for this one notice. It's deleted within 3 months after it's sent.",
@@ -129,7 +129,7 @@
       models: ["Mallard", "Christmas tree", "Tuxedo cat", "Castle", "Frog", "Cake", "Lighthouse", "Robot"]
     },
     ko: {
-      docTitle: "Decoy · 아직 짓는 중",
+      docTitle: "네모 · 아직 짓는 중",
       title: "아직 짓는 중이에요.",
       lead: "마지막 블럭 몇 개를 쌓고 있어요. 대기 목록에 올려 두면 iPhone에 나오는 날 메일로 알려 드릴게요.",
       emailLabel: "이메일", placeholder: "이메일 주소",
@@ -144,7 +144,7 @@
       models: ["청둥오리", "크리스마스 트리", "턱시도 고양이", "성", "개구리", "케이크", "등대", "로봇"]
     },
     ja: {
-      docTitle: "Decoy · 組み立て中",
+      docTitle: "Nemo · 組み立て中",
       title: "まだ組み立て中です。",
       lead: "最後のブロックを積んでいるところです。ウェイトリストに登録すると、iPhone版の公開日にメールでお知らせします。",
       emailLabel: "メール", placeholder: "メールアドレス",
@@ -163,8 +163,8 @@
 
   // 언어: 주소의 ?lang= → 전에 고른 것 → 영어
   var q = new URLSearchParams(location.search);
-  var store = { get: function () { try { return localStorage.getItem("decoy.lang"); } catch (e) { return null; } },
-                set: function (v) { try { localStorage.setItem("decoy.lang", v); } catch (e) {} } };
+  var store = { get: function () { try { return localStorage.getItem("nemo.lang"); } catch (e) { return null; } },
+                set: function (v) { try { localStorage.setItem("nemo.lang", v); } catch (e) {} } };
   var lang = [q.get("lang"), store.get(), "en"].filter(function (l) { return l && T[l]; })[0];
   var t = T[lang], idx = 0;
   var sel = document.getElementById("lang");
